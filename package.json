@@ -1,0 +1,27 @@
+{
+  "name": "projeto-eng-software-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exercícios de Modelagem no Ciclo de Vida (SDLC, TDD e Paradigmas do Software) resolvidos em TypeScript",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:cobertura": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "ex1": "tsx src/ex1-design-vs-codigo/demo.ts",
+    "ex2": "tsx src/ex2-entrega-incremental/demo.ts",
+    "ex3": "tsx src/ex3-validacao-com-tdd/demo.ts",
+    "ex4": "tsx src/ex4-simplicidade-e-xp/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.10"
+  }
+}

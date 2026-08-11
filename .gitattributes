@@ -1,0 +1,11 @@
+# Normaliza as quebras de linha no repositório (LF), preservando o padrão de cada
+# sistema operacional na cópia de trabalho.
+* text=auto eol=lf
+
+# Arquivos binários não devem sofrer normalização.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
